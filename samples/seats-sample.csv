@@ -1,0 +1,43 @@
+firm,vendor,product,tier,seat_holder,last_sign_in_days_ago,features_used,tier_features,monthly_cost_per_seat,contract_renewal_date,status,category
+Atelier Nordwind,Slack,Slack,Pro,A. Tremblay,2,messaging; huddles; canvases,messaging; channel-history; huddles; canvases,14.50,2026-12-18,active,chat
+Atelier Nordwind,Slack,Slack,Pro,J. Roy,45,messaging,messaging; channel-history; huddles; canvases,14.50,2026-12-18,active,chat
+Atelier Nordwind,Slack,Slack,Pro,M. Chen,130,,messaging; channel-history; huddles; canvases,14.50,2026-12-18,active,chat
+Atelier Nordwind,Slack,Slack,Pro,S. Patel,5,messaging; channel-history,messaging; channel-history; huddles; canvases,14.50,2026-12-18,active,chat
+Atelier Nordwind,Slack,Slack,Free,K. Osei,3,messaging,messaging; channel-history,0.00,2026-12-18,active,chat
+Atelier Nordwind,Slack,Slack,Free,L. Fortin,20,messaging; channel-history,messaging; channel-history,0.00,2026-12-18,active,chat
+Atelier Nordwind,Microsoft,Microsoft 365,Business,A. Tremblay,1,mail; documents,mail; documents; meetings,16.00,2027-01-15,active,productivity
+Atelier Nordwind,Microsoft,Microsoft 365,Business,R. Nguyen,75,mail,mail; documents; meetings,16.00,2027-01-15,active,productivity
+Atelier Nordwind,Microsoft,Microsoft 365,Business,P. Dubois,200,mail,mail; documents; meetings,16.00,2027-01-15,left,productivity
+Atelier Nordwind,Microsoft,Microsoft 365,Business,H. Smith,10,mail; documents,mail; documents; meetings,16.00,2027-01-15,active,productivity
+Atelier Nordwind,Microsoft,Microsoft 365,Business,T. Bouchard,,mail,mail; documents; meetings,16.00,2027-01-15,active,productivity
+Atelier Nordwind,Microsoft,Microsoft 365,Business,V. Roy,95,mail,mail; documents; meetings,16.00,2027-01-15,active,productivity
+Atelier Nordwind,Microsoft,Microsoft 365,Business,Z. Haddad,300,mail,mail; documents; meetings,,2027-01-15,left,productivity
+Atelier Nordwind,HubSpot,HubSpot,Free,G. Martin,4,contacts,contacts; deals,0.00,2027-02-01,active,crm
+Atelier Nordwind,HubSpot,HubSpot,Starter,D. Levesque,6,contacts; deals,contacts; deals; automation; reporting,28.00,2027-02-01,active,crm
+Atelier Nordwind,HubSpot,HubSpot,Starter,F. Ahmed,2,contacts; deals; automation,contacts; deals; automation; reporting,28.00,2027-02-01,active,crm
+Atelier Nordwind,HubSpot,HubSpot,Starter,N. Roy,40,contacts,contacts; deals; automation; reporting,28.00,2027-02-01,active,crm
+Atelier Nordwind,Figma,Figma,Professional,C. Bergeron,3,design; prototyping,design; prototyping; dev-mode,20.00,2026-12-31,active,design
+Atelier Nordwind,Adobe,Creative Cloud,All Apps,C. Bergeron,25,photoshop; illustrator,photoshop; illustrator; premiere,68.00,2027-03-01,active,design
+Atelier Nordwind,Figma,Figma,Professional,E. Walsh,50,design,design; prototyping; dev-mode,20.00,2026-12-31,active,design
+Atelier Nordwind,Zoom,Zoom,Pro,W. Gagnon,100,meetings,meetings; recordings; webinars,18.00,2027-01-31,active,meetings
+Atelier Nordwind,Zoom,Zoom,Pro,I. Cote,12,meetings; recordings,meetings; recordings; webinars,18.00,2027-01-31,active,meetings
+Clinique Boreale Sante,Microsoft,Microsoft 365,Business,Dr A. Simoneau,1,mail; documents,mail; documents; meetings,16.00,2026-12-05,active,productivity
+Clinique Boreale Sante,Microsoft,Microsoft 365,Business,B. Lachance,33,mail,mail; documents; meetings,16.00,2026-12-05,active,productivity
+Clinique Boreale Sante,Microsoft,Microsoft 365,Business,C. Fontaine,150,mail,mail; documents; meetings,16.00,2026-12-05,left,productivity
+Clinique Boreale Sante,Microsoft,Microsoft 365,Business,D. Mercier,5,mail; documents,mail; documents; meetings,16.00,2026-12-05,active,productivity
+Clinique Boreale Sante,Microsoft,Microsoft 365,Business,E. Charbonneau,88,mail,mail; documents; meetings,16.00,2026-12-05,active,productivity
+Clinique Boreale Sante,Microsoft,Microsoft 365,Business,S. Veilleux,28,mail,mail; documents; meetings,16.00,,active,productivity
+Clinique Boreale Sante,Slack,Slack,Free,F. Pelletier,2,messaging,messaging; channel-history,0.00,2027-01-20,active,chat
+Clinique Boreale Sante,Slack,Slack,Pro,G. Sansoucy,7,messaging,messaging; channel-history; huddles; canvases,14.50,2027-01-20,active,chat
+Clinique Boreale Sante,Slack,Slack,Pro,H. Belanger,3,messaging; huddles,messaging; channel-history; huddles; canvases,14.50,2027-01-20,active,chat
+Clinique Boreale Sante,Slack,Slack,Pro,J. Morin,65,messaging,messaging; channel-history; huddles; canvases,14.50,2027-01-20,active,chat
+Clinique Boreale Sante,Salesforce,Sales Cloud,Enterprise,K. Aubry,4,accounts; reports,accounts; opportunities; reports; automation,95.00,2027-04-15,active,crm
+Clinique Boreale Sante,Salesforce,Sales Cloud,Enterprise,L. Vachon,120,accounts,accounts; opportunities; reports; automation,95.00,2027-04-15,active,crm
+Clinique Boreale Sante,Salesforce,Sales Cloud,Enterprise,M. Desjardins,15,accounts; opportunities,accounts; opportunities; reports; automation,95.00,2027-04-15,active,crm
+Clinique Boreale Sante,Adobe,Creative Cloud,All Apps,N. Proulx,6,photoshop,photoshop; illustrator; premiere,68.00,2027-03-01,active,design
+Clinique Boreale Sante,Canva,Canva,Pro,N. Proulx,40,templates,templates; brand-kit; background-remover,16.99,2027-02-15,active,design
+Clinique Boreale Sante,Canva,Canva,Pro,O. Rheault,9,templates; brand-kit,templates; brand-kit; background-remover,16.99,2027-02-15,active,design
+Clinique Boreale Sante,Zoom,Zoom,Pro,P. St-Pierre,2,meetings; recordings,meetings; recordings; webinars,18.00,2027-01-31,active,meetings
+Clinique Boreale Sante,Zoom,Zoom,Pro,Q. Landry,45,meetings,meetings; recordings; webinars,18.00,2027-01-31,left,meetings
+Clinique Boreale Sante,HubSpot,HubSpot,Free,R. Coderre,11,contacts,contacts; deals,0.00,2027-02-01,active,crm
+Clinique Boreale Sante,Salesforce,Sales Cloud,Enterprise,T. Aubry,55,,accounts; opportunities; reports; automation,95.00,2027-04-15,active,crm
