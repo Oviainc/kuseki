@@ -1,9 +1,11 @@
-# Seat Sentinel — Sièges Dormants
+# Kuseki — Sièges Dormants
+
+![Kuseki](docs/banner.svg)
 
 A SaaS seat-waste sentinel for mid-size employers (IDEA #31
 in the OVIA income-ideas programme). Firms pay per seat, every month,
 for software whose seats were assigned once and never looked at
-again. Seat Sentinel reads a firm's seat list, flags the waste seat
+again. Kuseki reads a firm's seat list, flags the waste seat
 by seat against actual use, and produces the two artifacts a firm
 needs at a quarterly software review: a **dated savings register** and
 a **reclaim pack draft** ready for one-tap approval.

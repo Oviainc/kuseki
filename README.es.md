@@ -1,10 +1,12 @@
-# Seat Sentinel — Sièges Dormants
+# Kuseki — Sièges Dormants
+
+![Kuseki](docs/banner.svg)
 
 Un centinela del desperdicio de puestos SaaS para
 empleadores medianos (IDEA n.º 31 del programa de ideas de
 ingresos de OVIA). Las empresas pagan por puesto, cada mes, por
 software cuyos puestos se asignaron una vez y nunca se volvieron
-a mirar. Seat Sentinel lee la lista de puestos de una empresa,
+a mirar. Kuseki lee la lista de puestos de una empresa,
 marca el desperdicio puesto por puesto frente al uso real, y
 produce los dos artefactos que una empresa necesita en una revisión
 trimestral de software: un **registro de ahorros fechado** y

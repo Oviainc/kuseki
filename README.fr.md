@@ -1,10 +1,12 @@
-# Seat Sentinel — Sièges Dormants
+# Kuseki — Sièges Dormants
+
+![Kuseki](docs/banner.svg)
 
 Un sentinelle du gaspillage de sièges SaaS pour les
 employeurs de taille moyenne (IDÉE n° 31 du programme d'idées de
 revenus OVIA). Les entreprises paient par siège, chaque mois, pour
 des logiciels dont les sièges ont été attribués une fois et jamais
-revus ensuite. Seat Sentinel lit la liste de sièges d'une
+revus ensuite. Kuseki lit la liste de sièges d'une
 entreprise, signale le gaspillage siège par siège par rapport à
 l'usage réel, et produit les deux artefacts dont une entreprise a
 besoin lors d'une revue logicielle trimestrielle : un **registre
